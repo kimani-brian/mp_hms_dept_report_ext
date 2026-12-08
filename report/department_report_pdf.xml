@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- A department at 0 has a bar of width 0, and QWeb drops an attribute whose value is
+         falsy, so the bar lost its data-width. Written as text, 0 stays. The drawn bar is
+         unchanged: its style carries the width, with a 2px minimum. -->
+    <template id="report_hms_department_zero_bars" inherit_id="mp_finance_insights_ext.report_hms_department">
+        <xpath expr="//div[hasclass('o_mp_hms_pdf_bar')]" position="attributes">
+            <attribute name="t-att-data-width">str(bar['width'])</attribute>
+        </xpath>
+    </template>
+</odoo>

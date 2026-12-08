@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_hms_department_list_invoice_types" model="ir.ui.view">
+        <field name="name">mp.hms.department.list.invoice.types</field>
+        <field name="model">mp.hms.department</field>
+        <field name="inherit_id" ref="mp_finance_insights_ext.view_hms_department_list"/>
+        <field name="arch" type="xml">
+            <field name="source_types" position="after">
+                <field name="invoice_types"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="view_hms_department_form_invoice_types" model="ir.ui.view">
+        <field name="name">mp.hms.department.form.invoice.types</field>
+        <field name="model">mp.hms.department</field>
+        <field name="inherit_id" ref="mp_finance_insights_ext.view_hms_department_form"/>
+        <field name="arch" type="xml">
+            <field name="source_types" position="after">
+                <field name="invoice_types" placeholder="e.g. appointment,treatment"/>
+            </field>
+        </field>
+    </record>
+</odoo>
